@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="game-header">
+      <p class="eyebrow">THE CLASSIC SHOWDOWN</p>
+      <h1>Rock <span class="title-accent">Paper</span> Scissors</h1>
+      <p class="subtitle">Pick your move. The first to 5 wins.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Score">
+      <div class="score-card">
+        <span class="score-label">YOU</span>
+        <span class="score" id="player-score" aria-live="polite">0</span>
+      </div>
+      <span class="score-divider" aria-hidden="true">:</span>
+      <div class="score-card">
+        <span class="score-label">COMPUTER</span>
+        <span class="score" id="computer-score" aria-live="polite">0</span>
+      </div>
+    </section>
+
+    <section class="round-panel" aria-live="polite" aria-atomic="true">
+      <p class="round-label" id="round-label">READY?</p>
+      <p class="round-message" id="round-message">Make your move to start playing.</p>
+      <div class="versus" aria-label="Round choices">
+        <div class="choice">
+          <span class="choice-icon" id="player-choice" aria-hidden="true">?</span>
+          <span class="choice-name">YOU</span>
+        </div>
+        <span class="versus-divider" aria-hidden="true">VS</span>
+        <div class="choice">
+          <span class="choice-icon" id="computer-choice" aria-hidden="true">?</span>
+          <span class="choice-name">COMPUTER</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Choose your move">
+      <p class="controls-label">CHOOSE YOUR MOVE</p>
+      <div class="move-buttons">
+        <button class="move-button" type="button" data-choice="rock" aria-label="Choose rock">
+          <span class="move-icon" aria-hidden="true">✊</span>
+          <span>Rock</span>
+        </button>
+        <button class="move-button" type="button" data-choice="paper" aria-label="Choose paper">
+          <span class="move-icon" aria-hidden="true">✋</span>
+          <span>Paper</span>
+        </button>
+        <button class="move-button" type="button" data-choice="scissors" aria-label="Choose scissors">
+          <span class="move-icon" aria-hidden="true">✌️</span>
+          <span>Scissors</span>
+        </button>
+      </div>
+      <button class="reset-button" id="reset-button" type="button">↻ <span>Reset game</span></button>
+    </section>
+  </main>
+</body>
+</html>
